@@ -1,0 +1,8 @@
+# LTSpice
+*.log
+*.op.raw
+*.raw
+
+# KiCAD
+*.lck
+*/.history/

@@ -86,10 +86,6 @@
           ""
         ],
         [
-          "courtyards_overlap|121955000|56955000|4dd54b9b-767e-48cc-a5b1-5351e91d0a67|e968d4e9-fb3d-4c0c-b5d3-37a57f915f62",
-          "TP and connector have enough space"
-        ],
-        [
           "invalid_outline|100000000|52000000|b23e9bda-faab-4e77-b0eb-7847febc933c|5fc169b6-c611-431a-a9dc-f935a33b3c95",
           ""
         ],
@@ -281,7 +277,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.3"
+      "sch_revision": "0.4"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -724,7 +720,7 @@
         "uuid": "fb7e53ef-945e-43f3-87c0-6fd912978332"
       }
     ],
-    "used_designators": "#PWR1-14,C1-8,H1-2,J1-3,Q1-2,R1-2,SW1,TP1-3,U1",
+    "used_designators": "#PWR1-17,C1-8,H1-2,J1-3,Q1-2,R1-5,SW1,TP1-4,U1,Y1",
     "variants": []
   },
   "sheets": [
