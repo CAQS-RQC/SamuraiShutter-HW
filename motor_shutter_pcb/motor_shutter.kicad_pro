@@ -76,28 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "copper_edge_clearance|100370000|65150000|b23e9bda-faab-4e77-b0eb-7847febc933c|0503b255-971f-403a-821d-479b635fe894",
-          ""
-        ],
-        [
-          "copper_edge_clearance|100370000|75450000|6f7eb2be-667e-49c5-88a1-25fe68a1fd76|fb5c42c7-d54c-4e9d-894b-c4bc81286e84",
-          ""
-        ],
-        [
-          "invalid_outline|100000000|52000000|b23e9bda-faab-4e77-b0eb-7847febc933c|5fc169b6-c611-431a-a9dc-f935a33b3c95",
-          ""
-        ],
-        [
-          "silk_edge_clearance|100480000|68472000|5f083d9c-b995-4b32-9b13-31416f0f8202|7befa29a-3278-4368-aeba-f5e66ee2078a",
-          ""
-        ],
-        [
-          "silk_edge_clearance|109250000|100000000|6acd33fc-1865-45b9-a0b4-9414d0677f2d|18eba280-8023-42dd-879a-7ea015985516",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -564,7 +543,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Outputs/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

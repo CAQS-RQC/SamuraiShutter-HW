@@ -5892,7 +5892,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 44.45 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -6233,7 +6233,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 209.55 102.87 90)
 		(unit 1)
 		(body_style 1)
@@ -6245,7 +6245,7 @@
 		(fields_autoplaced yes)
 		(uuid "6143a3bb-fffb-4c43-be18-0d801b06f600")
 		(property "Reference" "C12"
-			(at 208.661 95.8997 90)
+			(at 209.55 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6255,7 +6255,7 @@
 			)
 		)
 		(property "Value" "220u"
-			(at 208.661 98.4397 90)
+			(at 209.55 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6264,7 +6264,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_10x7.9"
+		(property "Footprint" "Capacitor_THT:C_Radial_D10.0mm_H16.0mm_P5.00mm"
 			(at 213.36 101.9048 0)
 			(hide yes)
 			(show_name no)
@@ -6286,7 +6286,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "Unpolarized capacitor"
 			(at 209.55 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6308,7 +6308,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part #" ""
+		(property "Manufacturer Part #" "ECEA1EN221U"
 			(at 209.55 102.87 0)
 			(hide yes)
 			(show_name no)
