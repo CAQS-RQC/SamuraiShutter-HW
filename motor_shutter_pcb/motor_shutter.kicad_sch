@@ -5700,7 +5700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P2.50mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x7.9"
 			(at 59.3852 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -6603,7 +6603,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P2.50mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x7.9"
 			(at 213.36 101.9048 0)
 			(hide yes)
 			(show_name no)
