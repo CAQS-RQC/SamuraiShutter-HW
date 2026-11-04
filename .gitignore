@@ -6,3 +6,4 @@
 # KiCAD
 *.lck
 */.history/
+*/*_missing3Dmodels.txt
