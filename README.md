@@ -8,6 +8,33 @@ Initial design from https://arxiv.org/abs/1509.01566, mechanical and electrical 
 - Rough LTspice transient simulation for the output filter. 
 - Some documentation from Tubingen U internal wiki.
 
-Note from Jonas:
-"The motor is currently only on Digikey and I haven't found any good replacement yet (let me know if you find a good replacement). It gets re-stocked every so often, but we already purchased a significant portion of their stock previously. But I think the company (Minebea Mitsumi) is Japanese so you might have easier options to purchase the motors."
+# BOM and infos
+## PCB
+- Made at PBAN standard FR-4 1.6mm 2 layers
+- Wires AWG28 (small)
+    - PCB → motor
+    - PCB → power supply
+- SMA to trigger (**2-4ms delay expected, jitter is low** but delay will vary per unit ⇒ characterization needed.)
 
+## Assembling the shutter
+- Print the base mount + clamp + blade
+    - Drill **slowly** using a “thread tap” on the thin sides
+        - M3 on the sides (2 holes)
+        - M4 on the bottom (1 central hole)
+        - ***PLA will melt if you go too fast***
+- Glue rubber on both sides following the lip guide
+    - Ref. ? 
+    - _I initially got 2mm rubber (ＭＢＬ－１００ 27068588) but broke the base mount lip trying to fit in the 1.7mm hole_.
+- Put the blade on the motor (1mm diam.)
+- Clamp the motor using M3x6 screws
+    - Ref. PNN7RE08JD
+
+## Putting it on the optical table
+### Classic post
+Just use a standard optical post e.g. 20mm M4 and screw it in.
+### Vibration isolation
+Need to add a vibration isolation spacer e.g. RS 0714722.
+
+- Tubingen does a stack post 9mm + 10mm isolation spacer + spacer 1mm = 20mm
+- Maybe for us post 10mm + 10mm isolation spacer?
+    - Seems like we don’t have 9mm posts in stock. If we need custom then let’s just make 10mm, *but maybe I’m missing something obvious?*
