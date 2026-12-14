@@ -1,10 +1,10 @@
 # SamuraiShutter
 Fast compact in-house laser shutter.
 
-Initial design from https://arxiv.org/abs/1509.01566, mechanical and electrical design improved by Tubingen U (Jonas Drotleff as contact).
+Initial design from https://arxiv.org/abs/1509.01566, mechanical and electrical design improved by Tubingen U (Jonas Drotleff as contact). Our work is a fork of TubingenU.
 
 - 3D models from Inventor 2026 but also exported as STP (3D print).
-- PCB design files from KiCad 10 as well as manufacturing files (PCBWay for naked and and Mouser for chips).
+- PCB design files from KiCad 10 as well as manufacturing files (we use P-Ban for naked board and and Mouser for chips).
 - Rough LTspice transient simulation for the output filter. 
 - Some documentation from Tubingen U internal wiki.
 
@@ -24,8 +24,9 @@ Initial design from https://arxiv.org/abs/1509.01566, mechanical and electrical 
         - ***PLA will melt if you go too fast***
 - Glue rubber on both sides following the lip guide
     - Ref. ? 
-    - _I initially got 2mm rubber (ＭＢＬ－１００ 27068588) but broke the base mount lip trying to fit in the 1.7mm hole_.
-- Put the blade on the motor (1mm diam.)
+    - _I initially got 2mm rubber (ＭＢＬ－１００ 27068588) but broke the base mount lip trying to fit in the 1.7mm hole_. We will widen the hole to house this specific reference.
+- Flatten the motor axle, so the blade doesn't slide easily.
+- Put the blade on the motor.
 - Clamp the motor using M3x6 screws
     - Ref. PNN7RE08JD
 
